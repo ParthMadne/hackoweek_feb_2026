@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech-Summit '26 | Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <nav class="glass-nav">
+        <a href="../week1/index.html" class="back-link"><i data-lucide="arrow-left"></i> Portfolio</a>
+        <div class="logo">SUMMIT<span>'26</span></div>
+    </nav>
+
+    <div class="form-container">
+        <div class="form-card glass">
+            <header>
+                <h1>Reserve your spot.</h1>
+                <p>Join the 2026 Annual Tech Symposium.</p>
+            </header>
+
+            <form id="registrationForm">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="name@college.edu" required>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label>Department</label>
+                        <select>
+                            <option>CSE</option>
+                            <option>IT</option>
+                            <option>ECE</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Year</label>
+                        <select>
+                            <option>1st Year</option>
+                            <option>2nd Year</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Interest Area</label>
+                    <div class="checkbox-group">
+                        <label class="chip"><input type="checkbox"> AI/ML</label>
+                        <label class="chip"><input type="checkbox"> Web Dev</label>
+                        <label class="chip"><input type="checkbox"> Robotics</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Complete Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>

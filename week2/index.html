@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Dining | Week 2</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <nav class="glass-nav">
+        <a href="../week1/index.html" class="back-link"><i data-lucide="chevron-left"></i> Back to Portfolio</a>
+        <div class="logo">LUMIÈRE</div>
+        <div class="cart-icon"><i data-lucide="shopping-bag"></i></div>
+    </nav>
+
+    <main>
+        <header class="menu-header">
+            <span class="subtitle">Seasonal Flavors</span>
+            <h1>The Digital Menu</h1>
+            <div class="filter-bar">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Starters</button>
+                <button class="filter-btn">Mains</button>
+                <button class="filter-btn">Desserts</button>
+            </div>
+        </header>
+
+        <section class="menu-grid">
+            <div class="menu-card glass">
+                <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="item-info">
+                    <div class="item-header">
+                        <h3>Quinoa Power Bowl</h3>
+                        <span class="price">$14</span>
+                    </div>
+                    <p>Fresh kale, roasted chickpeas, avocado, and lemon tahini dressing.</p>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+
+            <div class="menu-card glass">
+                <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="item-info">
+                    <div class="item-header">
+                        <h3>Truffle Mushroom Pizza</h3>
+                        <span class="price">$22</span>
+                    </div>
+                    <p>Wild mushrooms, mozzarella, and white truffle oil drizzle.</p>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+
+            <div class="menu-card glass">
+                <div class="item-image" style="background-image: url('https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=500&q=80')"></div>
+                <div class="item-info">
+                    <div class="item-header">
+                        <h3>Glazed Donut Trio</h3>
+                        <span class="price">$09</span>
+                    </div>
+                    <p>Hand-crafted donuts with seasonal fruit glazes and sprinkles.</p>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
